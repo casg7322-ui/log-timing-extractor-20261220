@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/casg7322-ui/log-timing-extractor-20261220/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/leaderboard)
 [![reward](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/casg7322-ui/log-timing-extractor-20261220/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
 
-Tiny Python 3.13 program: sums every `took=<digits>ms` value in the log file in `/input/` and writes the exact integer total to the matching `.out` file in `/output/`.
+A 145-byte Python 3.13 program, golfed for size without losing correctness: it finds the single log file in `/input/`, extracts and sums every `took=<digits>ms` timing value it contains, and writes the exact integer total — no rounding, no trailing newline — to the matching `.out` file in `/output/`.
 
 ## Run
 
